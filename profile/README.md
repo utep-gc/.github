@@ -1,3 +1,5 @@
+<p><img src="https://raw.githubusercontent.com/utep-gc/.github/main/utep-avatar.jpg" width="140" alt="UTEP Global Trade Network logosu"></p>
+
 # UTEP Global Trade Network
 
 ### Şirketler arasında yeni bağlantılar, ticaret için yeni fırsatlar
